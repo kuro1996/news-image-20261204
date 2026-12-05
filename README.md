@@ -1,5 +1,9 @@
 # THE WORLD IN ONE DAY — news-image-20261204
 
+[![news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/kuro1996/news-image-20261204/rank.svg)](https://make.fun/c/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/kuro1996/news-image-20261204/reward.svg)](https://make.fun/c/news-image-20261204)
+
 A single 1024×1024 broadsheet image of world news from **Friday, 4 December 2026**:
 **45 dated stories across 10 regions, with source + status on every story.**
 
